@@ -1,0 +1,19 @@
+name: Build Real Life X
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package addon
+        run: |
+          mkdir -p dist
+          (cd behavior_pack && zip -qr ../dist/RealLifeBP.mcpack .)
+          (cd resource_pack && zip -qr ../dist/RealLifeRP.mcpack .)
+          (cd dist && zip Real-Life-X.mcaddon RealLifeBP.mcpack RealLifeRP.mcpack)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Real-Life-X
+          path: dist/Real-Life-X.mcaddon
