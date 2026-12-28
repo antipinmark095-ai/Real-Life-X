@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Real Life X Resources",
+    "description": "Ресурсы",
+    "uuid": "d9438f9c-9a9d-4c65-a40c-5105b985a302",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "d9438f9c-9a9d-4c65-a40c-5105b985a305",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
