@@ -1,1 +1,32 @@
-{"format_version":"1.21.0","minecraft:item":{"description":{"identifier":"rlx:tablet","menu_category":{"category":"items"}},"components":{"minecraft:display_name":{"value":"Планшет"},"minecraft:icon":{"texture":"rlx_tablet"},"minecraft:max_stack_size":1,"minecraft:interact_button":true,"minecraft:food":{"nutrition":0,"saturation_modifier":0,"can_always_eat":true},"minecraft:use_modifiers":{"use_duration":0.1,"movement_modifier":1}}}}
+{
+  "format_version": "1.21.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "rlx:tablet",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "Планшет"
+      },
+      "minecraft:icon": {
+        "textures": {
+          "default": "rlx_tablet"
+        }
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:interact_button": true,
+      "minecraft:food": {
+        "nutrition": 0,
+        "saturation_modifier": 0,
+        "can_always_eat": true
+      },
+      "minecraft:use_modifiers": {
+        "use_duration": 0.1,
+        "movement_modifier": 1
+      }
+    }
+  }
+}
