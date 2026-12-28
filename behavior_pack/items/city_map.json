@@ -12,7 +12,7 @@
         "value": "Карта города"
       },
       "minecraft:icon": {
-        "texture": "map"
+        "texture": "rlx_city_map"
       },
       "minecraft:max_stack_size": 1,
       "minecraft:interact_button": true,
