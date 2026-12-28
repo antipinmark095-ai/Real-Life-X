@@ -9,6 +9,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Package addon
         run: |
+          python -m pip install pillow
+          python tools/icons.py
           mkdir -p dist
           (cd behavior_pack && zip -qr ../dist/RealLifeBP.mcpack .)
           (cd resource_pack && zip -qr ../dist/RealLifeRP.mcpack .)
