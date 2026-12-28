@@ -12,7 +12,7 @@
         "value": "Кошелёк"
       },
       "minecraft:icon": {
-        "texture": "gold_ingot"
+        "texture": "rlx_wallet"
       },
       "minecraft:max_stack_size": 1,
       "minecraft:interact_button": true,
