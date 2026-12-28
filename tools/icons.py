@@ -13,3 +13,9 @@ for i,id in enumerate(["phone","passport","card","city_map","work_badge","wallet
  else:
   d.rectangle((8,10,23,18),outline="white");d.line((9,18,9,25),fill="white",width=2);d.line((22,18,22,25),fill="white",width=2)
  im.save(out/("rlx_"+id+".png"))
+
+for i,id in enumerate(["key","ticket","parcel","watch","tablet","radio"]):
+ im=Image.new("RGBA",(32,32));d=ImageDraw.Draw(im)
+ d.rounded_rectangle((5,5,26,26),radius=3,fill=["#d9a520","#f4e3b2","#ad7848","#40536b","#2563eb","#334155"][i],outline="#171717",width=2)
+ d.rectangle((9,9,22,17),fill="#d8efff");d.line((10,21,21,21),fill="#ffffff",width=2)
+ im.save(out/("rlx_"+id+".png"))
