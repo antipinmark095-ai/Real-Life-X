@@ -9,10 +9,10 @@
     },
     "components": {
       "minecraft:display_name": {
-        "value": "Рабочий пропуск"
+        "value": "Пропуск"
       },
       "minecraft:icon": {
-        "texture": "name_tag"
+        "texture": "rlx_work_badge"
       },
       "minecraft:max_stack_size": 1,
       "minecraft:interact_button": true,
