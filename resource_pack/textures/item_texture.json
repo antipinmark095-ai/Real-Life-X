@@ -1,1 +1,54 @@
-{"resource_pack_name":"Real Life X","texture_name":"atlas.items","texture_data":{"rlx_phone":{"textures":"textures/items/rlx_phone"},"rlx_passport":{"textures":"textures/items/rlx_passport"},"rlx_card":{"textures":"textures/items/rlx_card"},"rlx_city_map":{"textures":"textures/items/rlx_city_map"},"rlx_work_badge":{"textures":"textures/items/rlx_work_badge"},"rlx_wallet":{"textures":"textures/items/rlx_wallet"},"rlx_chair":{"textures":"textures/items/rlx_chair"},"rlx_table":{"textures":"textures/items/rlx_table"},"rlx_lamp":{"textures":"textures/items/rlx_lamp"},"rlx_sofa":{"textures":"textures/items/rlx_sofa"}}}
+{
+  "resource_pack_name": "Real Life X",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "rlx_phone": {
+      "textures": "textures/items/rlx_phone"
+    },
+    "rlx_passport": {
+      "textures": "textures/items/rlx_passport"
+    },
+    "rlx_card": {
+      "textures": "textures/items/rlx_card"
+    },
+    "rlx_city_map": {
+      "textures": "textures/items/rlx_city_map"
+    },
+    "rlx_work_badge": {
+      "textures": "textures/items/rlx_work_badge"
+    },
+    "rlx_wallet": {
+      "textures": "textures/items/rlx_wallet"
+    },
+    "rlx_chair": {
+      "textures": "textures/items/rlx_chair"
+    },
+    "rlx_table": {
+      "textures": "textures/items/rlx_table"
+    },
+    "rlx_lamp": {
+      "textures": "textures/items/rlx_lamp"
+    },
+    "rlx_sofa": {
+      "textures": "textures/items/rlx_sofa"
+    },
+    "rlx_key": {
+      "textures": "textures/items/rlx_key"
+    },
+    "rlx_ticket": {
+      "textures": "textures/items/rlx_ticket"
+    },
+    "rlx_parcel": {
+      "textures": "textures/items/rlx_parcel"
+    },
+    "rlx_watch": {
+      "textures": "textures/items/rlx_watch"
+    },
+    "rlx_tablet": {
+      "textures": "textures/items/rlx_tablet"
+    },
+    "rlx_radio": {
+      "textures": "textures/items/rlx_radio"
+    }
+  }
+}
